@@ -8,16 +8,16 @@ load_dotenv()
 # OpenRouter API key
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 
-# Council members - list of OpenRouter model identifiers
+# Council members - ALL FREE models
 COUNCIL_MODELS = [
-    "openai/gpt-5.1",
-    "google/gemini-3-pro-preview",
-    "anthropic/claude-sonnet-4.5",
-    "x-ai/grok-4",
+    "google/gemini-flash-1.5-8b",           # Free - Google's fast model
+    "meta-llama/llama-3.1-8b-instruct:free", # Free - Meta's Llama 3.1
+    "mistralai/mistral-7b-instruct:free",    # Free - Mistral AI
+    "microsoft/phi-3-mini-128k-instruct:free", # Free - Microsoft Phi-3
 ]
 
 # Chairman model - synthesizes final response
-CHAIRMAN_MODEL = "google/gemini-3-pro-preview"
+CHAIRMAN_MODEL = "mistralai/mistral-7b-instruct:free"  # Free
 
 # OpenRouter API endpoint
 OPENROUTER_API_URL = "https://openrouter.ai/api/v1/chat/completions"
